@@ -109,3 +109,22 @@ h3 {
   font-weight: 700;
   font-size: 1.3rem;
 }
+
+/* BUTTONS */
+.btn {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 3px;
+  padding: .7em 2.1em;
+  display: inline-block;
+  cursor: pointer;
+  background-color: var(--clr-primary-400);
+  color: var(--clr-neutral-800);
+  transition: background-color .2s, color .2s;
+}
+
+.btn:hover {
+  background-color: var(--clr-neutral-800);
+  color: var(--clr-neutral-150);
+}
