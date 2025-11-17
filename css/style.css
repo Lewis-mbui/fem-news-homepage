@@ -1,3 +1,15 @@
+/* CUSTOM PROPERTIES */
+:root {
+  --clr-primary-300: hsl(35, 77%, 62%);
+  --clr-primary-400: hsl(5, 85%, 63%);
+
+  --clr-neutral-100: #fff;
+  --clr-neutral-150: hsl(36, 100%, 99%);
+  --clr-neutral-200: hsl(233, 8%, 79%);
+  --clr-neutral-400: hsl(236, 13%, 42%);
+  --clr-neutral-800: hsl(240, 100%, 5%);
+}
+
 /* RESET STYLES */
 /* Box sizing rules */
 *,
