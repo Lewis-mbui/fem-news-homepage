@@ -6,7 +6,37 @@
     <title>News Homepage</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body style="padding: 0.8rem">
-    <a class="btn" href="#">Read More</a>
+  <body style="padding: 2rem">
+    <header>
+      <div class="wrapper header__wrapper">
+        <img
+          class="header__logo"
+          src="/assets/images/logo.svg"
+          alt="Web 3 Home"
+        />
+        <nav class="header__nav js-header__nav">
+          <img
+            class="header__close-icon js-close-icon"
+            src="/assets/images/icon-menu-close.svg"
+            alt=""
+          />
+          <ul class="header__links" role="list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">New</a></li>
+            <li><a href="#">Popular</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Categories</a></li>
+          </ul>
+          <img
+            class="header__menu-icon js-menu-icon"
+            src="/assets/images/icon-menu.svg"
+            alt=""
+          />
+        </nav>
+        <div class="js-overlay overlay"></div>
+      </div>
+    </header>
+
+    <script src="/scripts/index.js"></script>
   </body>
 </html>
