@@ -295,3 +295,53 @@ h3 {
   border-color: transparent;
   padding-block-end: 0;
 }
+
+/* EXTRAS SECTION */
+.extras__list {
+  counter-reset: counter-extras;
+  display: grid;
+  row-gap: 2.5rem;
+}
+
+.extra {
+  display: flex;
+  align-items: center;
+  counter-increment: counter-extras;
+  column-gap: 1.5rem;
+}
+
+.extra__image {
+  max-width: 110px;
+}
+
+.extra__title {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  row-gap: .6rem;
+  margin-bottom: .6rem;
+  font-size: 1.14rem;
+}
+
+.extra__title:hover {
+  color: var(--clr-primary-400);
+}
+
+.extra__title::before {
+  content: '0'counter(counter-extras);
+  color: var(--clr-primary-400);
+  font-size: 2.12rem;
+}
+
+.extra__text {
+  color: var(--clr-neutral-400);
+  max-width: 22ch;
+}
+
+@media (min-width: 37.5em) {
+  .extras__list {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    column-gap: 2rem;
+  }
+}
+
