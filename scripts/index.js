@@ -3,12 +3,20 @@ const headerNav = document.querySelector('.js-header__nav');
 const menuIcon = document.querySelector('.js-menu-icon');
 const overlayDiv = document.querySelector('.js-overlay');
 
-menuIcon.addEventListener('click', () => {
+function toggleMenu() {
   headerNav.classList.toggle('expanded');
   overlayDiv.classList.toggle('enabled');
+}
+
+menuIcon.addEventListener('click', () => {
+  toggleMenu();
 });
 
 closeIcon.addEventListener('click', () => {
-  headerNav.classList.toggle('expanded');
-  overlayDiv.classList.toggle('enabled');
+  toggleMenu();
 });
+
+overlayDiv.addEventListener('click', () => {
+  toggleMenu();
+});
+
